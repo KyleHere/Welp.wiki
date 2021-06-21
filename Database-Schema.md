@@ -1,4 +1,4 @@
-https://dbdiagram.io/d/60d0d4830c1ff875fcd5d16e (Placeholder)
+https://dbdiagram.io/d/60d0d4830c1ff875fcd5d16e 
 
 # **Database Schema**
 
@@ -38,21 +38,13 @@ https://dbdiagram.io/d/60d0d4830c1ff875fcd5d16e (Placeholder)
 | ownerId      | string     | not null, unique          |
 | title        | string     | not null                  |
 | description  | textarea | not null                    |
-| createdAt    | datetime | not null                    |
-| updatedAt    | datetime | not null                    |
-
-* `ownerId` references `users` table
-
-## `maps`
-| column name  | data type  | details                   |
-|--------------|------------|---------------------------|
-| id           | integer    | not null, primary key     |
-| businessId   | string     | not null, unique          |
 | lat          | string     | not null                  |
 | lng          | textarea   | not null                  |
 | address      | varchar    | not null                  |
 | city         | varchar    | not null                  |
 | state        | varchar    | not null                  |
 | zipCode      | varchar    | not null                  |
+| createdAt    | datetime | not null                    |
+| updatedAt    | datetime | not null                    |
 
-* `businessId` references `business` table
+* `ownerId` references `users` table
