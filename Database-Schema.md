@@ -54,3 +54,5 @@ https://dbdiagram.io/d/60d0d4830c1ff875fcd5d16e (Placeholder)
 | city         | varchar    | not null                  |
 | state        | varchar    | not null                  |
 | zipCode      | varchar    | not null                  |
+
+* `businessId` references `business` table
