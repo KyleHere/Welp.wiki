@@ -8,10 +8,10 @@ https://dbdiagram.io/d/60d0d4830c1ff875fcd5d16e
 |--------------|------------|---------------------------|
 | id           | integer    | not null, primary key     |
 | username     | string     | not null, unique          |
-| firstName    | string     | not null                  |
-| lastName     | string     | not null                  |
 | email        | string     | not null, unique          |
-| hashedPassword | string     | not null                  |
+| hashedPassword| string    | not null                  |
+| createdAt    | timestamp  | not null                  |
+| updatedAt    | timestamp  | not null                  |
 
 
 
