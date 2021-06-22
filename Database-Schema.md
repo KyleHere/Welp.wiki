@@ -38,8 +38,8 @@ https://dbdiagram.io/d/60d0d4830c1ff875fcd5d16e
 | ownerId      | string     | not null, unique          |
 | title        | string     | not null                  |
 | description  | string     | not null                  |
-| lat          | string     | not null                  |
-| lng          | string     | not null                  |
+| lat          | decimal    | not null                  |
+| lng          | decimal    | not null                  |
 | address      | string     | not null                  |
 | city         | string     | not null                  |
 | state        | string     | not null                  |
