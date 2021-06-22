@@ -35,7 +35,7 @@ https://dbdiagram.io/d/60d0d4830c1ff875fcd5d16e
 | column name  | data type  | details                   |
 |--------------|------------|---------------------------|
 | id           | integer    | not null, primary key     |
-| ownerId      | string     | not null, unique          |
+| ownerId      | integer    | not null, unique          |
 | title        | string     | not null                  |
 | description  | string     | not null                  |
 | lat          | decimal    | not null                  |
